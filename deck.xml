@@ -1,0 +1,48 @@
+        <deck name="WK_6th_Unit_1">
+            <fields>
+                <text lang="en-US" name="Front" sides="11"></text>
+                <text lang="en-US" name="Back" sides="01"></text>
+            </fields>
+            <cards>
+        <card tags="definition vocabulary">
+            <text name="Front">apparel</text>
+            <text name="Back">The clothing and accessories that someone wears.</text>
+        </card>
+        <card tags="definition vocabulary">
+            <text name="Front">besiege</text>
+            <text name="Back">To surround a place, typically a city or fortress, with armed forces to capture it or force its surrender.</text>
+        </card>
+        <card tags="sentence">
+            <text name="Front">apparel | ropa</text>
+            <text name="Back">She owns a shop that sells high-quality apparel. | Ella tiene una tienda que vende ropa de alta calidad.</text>
+        </card>
+        <card tags="sentence">
+            <text name="Front">besiege | asediar</text>
+            <text name="Back">The army besieged the castle for weeks before it fell. | El ejército asedió el castillo durante semanas antes de que cayera.</text>
+        </card>
+        <card tags="synonym vocabulary">
+            <text name="Front">apparel | ropa</text>
+            <text name="Back">Clothing | Vestimenta</text>
+        </card>
+        <card tags="synonym vocabulary">
+            <text name="Front">besiege | asediar</text>
+            <text name="Back">Encircle | Cercar</text>
+        </card>
+        <card tags="Traduction">
+            <text name="Front">apparel</text>
+            <text name="Back">ropa</text>
+        </card>
+        <card tags="Traduction">
+            <text name="Front">besiege</text>
+            <text name="Back">asediar</text>
+        </card>
+        <card tags="geography">
+            <text name="Front">¿Cuál es la capital de Francia?</text>
+            <text name="Back">París</text>
+        </card>
+        <card tags="math">
+            <text name="Front">2 + 2</text>
+            <text name="Back">4</text>
+        </card>
+            </cards>
+        </deck>

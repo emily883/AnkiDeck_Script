@@ -1,0 +1,75 @@
+{
+    "deckname": "WK_6th_Unit_1",
+    "cards": [
+        {
+            "tag": ["definition", "vocabulary"],
+            "cards": [
+                {
+                    "front": "apparel",
+                    "back": "The clothing and accessories that someone wears."
+                },
+                {
+                    "front": "besiege",
+                    "back": "To surround a place, typically a city or fortress, with armed forces to capture it or force its surrender."
+                }
+            ]
+        },
+        {
+            "tag": ["sentence"],
+            "cards": [
+                {
+                    "front": "apparel | ropa",
+                    "back": "She owns a shop that sells high-quality apparel. | Ella tiene una tienda que vende ropa de alta calidad."
+                },
+                {
+                    "front": "besiege | asediar",
+                    "back": "The army besieged the castle for weeks before it fell. | El ejército asedió el castillo durante semanas antes de que cayera."
+                }
+            ]
+        },
+        {
+            "tag": ["synonym", "vocabulary"],
+            "cards": [
+                {
+                    "front": "apparel | ropa",
+                    "back": "Clothing | Vestimenta"
+                },
+                {
+                    "front": "besiege | asediar",
+                    "back": "Encircle | Cercar"
+                }
+            ]
+        },
+        {
+            "tag": ["Traduction"],
+            "cards": [
+                {
+                    "front": "apparel",
+                    "back": "ropa"
+                },
+                {
+                    "front": "besiege",
+                    "back": "asediar"
+                }
+            ]
+        },
+        {
+            "tag": ["geography"],
+            "cards": [
+                {
+                    "front": "¿Cuál es la capital de Francia?",
+                    "back": "París"
+                }
+            ]
+        },
+        {
+            "tag": ["math"],
+            "cards": [
+                {
+                    "front": "2 + 2",
+                    "back": "4"
+                }
+            ]
+        }
+    ]
+}
